@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="468" viewBox="0 0 820 468">
+<rect width="100%" height="100%" fill="#2b2e33"/>
+<rect x="0" y="0" width="820" height="10" fill="#e86a17"/>
+<text x="24" y="40" font-family="Georgia,serif" font-size="21" fill="#f2ead8">ARA 961 · Torque por junta (simulação de brinquedo)</text>
+<text x="24" y="62" font-family="monospace" font-size="12" fill="#cbbfa5">Levantar carga do chão · carga 18 kg · assistência 45% · veredito: dentro_dos_limites</text>
+<text x="24" y="80" font-family="monospace" font-size="11" fill="#9fb3c8">cinza = torque bruto · laranja = assistido · traço de latão = limite fictício</text>
+<text x="24" y="114" font-family="Georgia,serif" font-size="15" fill="#f2ead8">Ombro</text>
+<circle cx="168" cy="108" r="6" fill="#111417" stroke="#c9a227" stroke-width="2"/>
+<rect x="190" y="92" width="176.1" height="15" fill="#8d99a6"/>
+<rect x="190" y="111" width="79.3" height="15" fill="#e86a17"/>
+<line x1="370.5" y1="88" x2="370.5" y2="130" stroke="#c9a227" stroke-width="3"/>
+<text x="376.1" y="105" font-family="monospace" font-size="12" fill="#d7dee6">53.68 N·m</text>
+<text x="279.3" y="124" font-family="monospace" font-size="12" fill="#ffb37a">24.16 N·m · 43.9% do limite</text>
+<text x="24" y="168" font-family="Georgia,serif" font-size="15" fill="#f2ead8">Cotovelo</text>
+<circle cx="168" cy="162" r="6" fill="#111417" stroke="#c9a227" stroke-width="2"/>
+<rect x="190" y="146" width="127.8" height="15" fill="#8d99a6"/>
+<rect x="190" y="165" width="57.5" height="15" fill="#e86a17"/>
+<line x1="321.2" y1="142" x2="321.2" y2="184" stroke="#c9a227" stroke-width="3"/>
+<text x="327.8" y="159" font-family="monospace" font-size="12" fill="#d7dee6">38.94 N·m</text>
+<text x="257.5" y="178" font-family="monospace" font-size="12" fill="#ffb37a">17.52 N·m · 43.8% do limite</text>
+<text x="24" y="222" font-family="Georgia,serif" font-size="15" fill="#f2ead8">Lombar</text>
+<circle cx="168" cy="216" r="6" fill="#111417" stroke="#c9a227" stroke-width="2"/>
+<rect x="190" y="200" width="470.0" height="15" fill="#8d99a6"/>
+<rect x="190" y="219" width="211.5" height="15" fill="#e86a17"/>
+<line x1="550.9" y1="196" x2="550.9" y2="238" stroke="#c9a227" stroke-width="3"/>
+<text x="670.0" y="213" font-family="monospace" font-size="12" fill="#d7dee6">143.25 N·m</text>
+<text x="411.5" y="232" font-family="monospace" font-size="12" fill="#ffb37a">64.46 N·m · 58.6% do limite</text>
+<text x="24" y="276" font-family="Georgia,serif" font-size="15" fill="#f2ead8">Quadril</text>
+<circle cx="168" cy="270" r="6" fill="#111417" stroke="#c9a227" stroke-width="2"/>
+<rect x="190" y="254" width="428.0" height="15" fill="#8d99a6"/>
+<rect x="190" y="273" width="192.6" height="15" fill="#e86a17"/>
+<line x1="518.1" y1="250" x2="518.1" y2="292" stroke="#c9a227" stroke-width="3"/>
+<text x="628.0" y="267" font-family="monospace" font-size="12" fill="#d7dee6">130.45 N·m</text>
+<text x="392.6" y="286" font-family="monospace" font-size="12" fill="#ffb37a">58.70 N·m · 58.7% do limite</text>
+<text x="24" y="330" font-family="Georgia,serif" font-size="15" fill="#f2ead8">Joelho</text>
+<circle cx="168" cy="324" r="6" fill="#111417" stroke="#c9a227" stroke-width="2"/>
+<rect x="190" y="308" width="455.8" height="15" fill="#8d99a6"/>
+<rect x="190" y="327" width="205.1" height="15" fill="#e86a17"/>
+<line x1="501.7" y1="304" x2="501.7" y2="346" stroke="#c9a227" stroke-width="3"/>
+<text x="655.8" y="321" font-family="monospace" font-size="12" fill="#d7dee6">138.91 N·m</text>
+<text x="405.1" y="340" font-family="monospace" font-size="12" fill="#ffb37a">62.51 N·m · 65.8% do limite</text>
+<text x="24" y="384" font-family="Georgia,serif" font-size="15" fill="#f2ead8">Tornozelo</text>
+<circle cx="168" cy="378" r="6" fill="#111417" stroke="#c9a227" stroke-width="2"/>
+<rect x="190" y="362" width="331.9" height="15" fill="#8d99a6"/>
+<rect x="190" y="381" width="149.4" height="15" fill="#e86a17"/>
+<line x1="403.3" y1="358" x2="403.3" y2="400" stroke="#c9a227" stroke-width="3"/>
+<text x="531.9" y="375" font-family="monospace" font-size="12" fill="#d7dee6">101.17 N·m</text>
+<text x="349.4" y="394" font-family="monospace" font-size="12" fill="#ffb37a">45.52 N·m · 70.0% do limite</text>
+<text x="24" y="450" font-family="monospace" font-size="11" fill="#cbbfa5">autonomia simulada 4.76 h · potência média 178.7 W · NÃO é equipamento real nem recomendação de uso</text>
+</svg>
